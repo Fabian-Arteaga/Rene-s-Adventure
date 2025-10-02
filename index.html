@@ -1,0 +1,1620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rene's Adventures - Belize's Premier Charter Company | Deep Sea Fishing & Island Tours</title>
+    <meta name="description" content="Experience world-class deep-sea fishing, snorkeling adventures, and sunset cruises in Belize with Captain Rene. Professional equipment, expert guides, and unforgettable island experiences.">
+    <meta name="keywords" content="Belize fishing charters, deep sea fishing, snorkeling tours, island adventures, sunset cruises, Captain Rene, Belize tourism">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Rene's Adventures - Belize's Premier Charter Company">
+    <meta property="og:description" content="Experience world-class deep-sea fishing, snorkeling adventures, and sunset cruises in pristine Belizean waters">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://renesadventures.com">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/premium-features.css">
+    
+    <!-- GoHighLevel Integration Placeholder -->
+    <meta name="ghl-integration" content="ready">
+    
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "TouristAttraction",
+        "name": "Rene's Adventures",
+        "description": "Premier charter boat company in Belize offering deep-sea fishing, snorkeling, and island tours",
+        "url": "https://renesadventures.com",
+        "telephone": "+501-XXX-XXXX",
+        "address": {
+            "@type": "PostalAddress",
+            "addressCountry": "BZ",
+            "addressRegion": "Belize"
+        },
+        "priceRange": "$400-$900",
+        "servesCuisine": "Fresh Seafood",
+        "amenityFeature": [
+            "Professional Fishing Equipment",
+            "Snorkeling Gear",
+            "Licensed Captain",
+            "Safety Equipment",
+            "Fresh Fish Preparation"
+        ]
+    }
+    </script>
+</head>
+<body>
+    <!-- Music Control (Background Island Vibes) -->
+    <div id="music-control" class="music-control">
+        <button id="music-toggle" class="music-btn" title="Play Island Vibes">
+            <i class="fas fa-music"></i>
+        </button>
+        <audio id="background-music" loop>
+            <!-- Island song will be integrated here -->
+            <source src="assets/island-vibes.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <img src="https://page.gensparksite.com/v1/base64_upload/f2c37eb8df5431d674213f6f8ad74779" alt="Rene's Adventures Logo" class="logo-img">
+                <span class="logo-text">Rene's Adventures</span>
+            </div>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="#booking" class="nav-link btn-primary">Book Now</a>
+            </div>
+            
+            <div class="nav-toggle" id="nav-toggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Video Selection Controls -->
+        <div class="hero-video-controls">
+            <div class="video-selector">
+                <button class="video-btn active" data-video="fishing" title="Deep Sea Fishing Action">
+                    <i class="fas fa-fish"></i>
+                </button>
+                <button class="video-btn" data-video="snorkeling" title="Barrier Reef Adventure">
+                    <i class="fas fa-mask"></i>
+                </button>
+                <button class="video-btn" data-video="sunset" title="Romantic Sunset Cruise">
+                    <i class="fas fa-sun"></i>
+                </button>
+                <button class="video-btn" data-video="island" title="Island Paradise">
+                    <i class="fas fa-umbrella-beach"></i>
+                </button>
+            </div>
+            <div class="video-info">
+                <span class="video-title">Deep Sea Fishing Adventure</span>
+            </div>
+        </div>
+
+        <div class="hero-video-container">
+            <!-- Multiple Video Sources for Different Experiences -->
+            <video id="hero-video-fishing" class="hero-video active" autoplay muted loop playsinline webkit-playsinline>
+                <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/6fe8e01e-86e8-4421-8bde-ebe0046a39f1" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            
+            <video id="hero-video-snorkeling" class="hero-video" muted loop playsinline webkit-playsinline>
+                <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/85a090c4-2143-4a67-9c37-b0032efc36ca" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            
+            <video id="hero-video-sunset" class="hero-video" muted loop playsinline webkit-playsinline>
+                <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/e1b7fc06-f500-4cc7-a456-fe7e0643fb28" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            
+            <video id="hero-video-island" class="hero-video" muted loop playsinline webkit-playsinline>
+                <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/f6ceb562-18a5-4896-96a4-e7770f1ec627" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            
+            <div class="hero-overlay"></div>
+        </div>
+        
+        <div class="hero-content" data-aos="fade-up">
+            <div class="hero-badge">
+                <i class="fas fa-trophy"></i>
+                <span>Belize's Premier Charter Company</span>
+            </div>
+            
+            <h1 class="hero-title dynamic-title">
+                <span id="title-main">Experience the <span class="highlight">Ultimate</span></span><br>
+                <span id="title-sub">Fishing Adventure in Belize</span>
+            </h1>
+            
+            <p class="hero-description">
+                Join Captain Rene for world-class deep-sea fishing, pristine snorkeling, 
+                and unforgettable island adventures in the crystal-clear waters of Belize. 
+                Professional equipment, expert guidance, and trophy catches guaranteed.
+            </p>
+            
+            <div class="hero-stats">
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Happy Guests</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+                <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="stat-number">100%</div>
+                    <div class="stat-label">Safety Record</div>
+                </div>
+            </div>
+            
+            <div class="hero-cta" data-aos="fade-up" data-aos-delay="500">
+                <a href="#booking" class="btn btn-primary btn-large">
+                    <i class="fas fa-calendar-alt"></i>
+                    Book Your Adventure
+                </a>
+                <a href="tel:+501XXXXXXX" class="btn btn-outline btn-large">
+                    <i class="fas fa-phone"></i>
+                    Call Captain Rene
+                </a>
+            </div>
+            
+            <div class="hero-features" data-aos="fade-up" data-aos-delay="600">
+                <div class="feature-item">
+                    <i class="fas fa-fish"></i>
+                    <span>Trophy Fish Guaranteed</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-users"></i>
+                    <span>Family Friendly</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>Fully Licensed & Insured</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-scroll-indicator" data-aos="fade-in" data-aos-delay="800">
+            <span>Scroll to Explore</span>
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-label">Our Charter Services</span>
+                <h2 class="section-title">Choose Your Adventure</h2>
+                <p class="section-description">
+                    From trophy fishing to pristine snorkeling, every charter is customized 
+                    for an unforgettable Belizean experience
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Deep Sea Fishing -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-image">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/97b6b4e552eae7efd1654b0b0d80c490" alt="Deep Sea Fishing - Trophy Mahi-Mahi">
+                        <div class="service-badge">Most Popular</div>
+                        <div class="service-overlay">
+                            <div class="overlay-content">
+                                <h4>Trophy Species Target</h4>
+                                <p>Mahi-Mahi • Wahoo • Kingfish • Tuna</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-header">
+                            <h3 class="service-title">Deep Sea Fishing</h3>
+                            <div class="service-price">
+                                <span class="price-from">Half Day</span>
+                                <span class="price-amount">$650</span>
+                                <span class="price-period">Full Day $900</span>
+                            </div>
+                        </div>
+                        <p class="service-description">
+                            Set out into the open waters for a thrilling offshore adventure where the big game fish roam. 
+                            Perfect for anglers looking to battle larger species while enjoying the excitement of deep sea action. 
+                            Your fresh catch will be cleaned and filleted for you, ready to enjoy after a day on the sea.
+                        </p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <i class="fas fa-clock"></i>
+                                <span>6-8 Hour Trips</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <span>Up to 6 Guests</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-fish"></i>
+                                <span>Equipment Included</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-utensils"></i>
+                                <span>Fresh Fish Prepared</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-block">Book Fishing Trip</a>
+                    </div>
+                </div>
+                
+                <!-- Barrier Reef Snorkeling -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-image">
+                        <img src="https://www.sunbreezesuites.com/wp-content/uploads/2025/04/belize-snorkeling-1170x650.png" alt="Belize Barrier Reef Snorkeling Adventure">
+                        <div class="service-badge family-friendly">UNESCO World Heritage</div>
+                        <div class="service-overlay">
+                            <div class="overlay-content">
+                                <h4>World's 2nd Largest Reef</h4>
+                                <p>Shark Ray Alley • Hol Chan Marine Reserve</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-header">
+                            <h3 class="service-title">Snorkeling & Island Tours</h3>
+                            <div class="service-price">
+                                <span class="price-from">From</span>
+                                <span class="price-amount">$400</span>
+                                <span class="price-period">/ Trip</span>
+                            </div>
+                        </div>
+                        <p class="service-description">
+                            Explore vibrant coral reefs, swim with tropical fish, and discover 
+                            secluded beaches perfect for families and non-fishers.
+                        </p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <i class="fas fa-clock"></i>
+                                <span>4-6 Hour Trips</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-users"></i>
+                                <span>All Ages Welcome</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-mask"></i>
+                                <span>Snorkel Gear Provided</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-island-tropical"></i>
+                                <span>Multiple Locations</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-block">Book Snorkel Tour</a>
+                    </div>
+                </div>
+                
+                <!-- Luxury Sunset Cruises -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-image">
+                        <img src="https://www.hamanasi.com/wp-content/uploads/2015/12/Sunset_WEB_DSC5431.jpg" alt="Luxury Caribbean Sunset Cruise with Champagne">
+                        <div class="service-badge romantic">Luxury Romance</div>
+                        <div class="service-overlay">
+                            <div class="overlay-content">
+                                <h4>Caribbean Sunset Magic</h4>
+                                <p>Champagne • Gourmet Appetizers • Live Music</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-header">
+                            <h3 class="service-title">Sunset & Dinner Cruises</h3>
+                            <div class="service-price">
+                                <span class="price-contact">Contact for Pricing</span>
+                            </div>
+                        </div>
+                        <p class="service-description">
+                            Watch breathtaking Caribbean sunsets while enjoying fresh seafood 
+                            prepared onboard. Perfect for couples and special occasions.
+                        </p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <i class="fas fa-clock"></i>
+                                <span>3-4 Hour Cruises</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-heart"></i>
+                                <span>Romantic Setting</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-utensils"></i>
+                                <span>Gourmet Seafood</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-wine-glass"></i>
+                                <span>Beverages Included</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-block">Book Sunset Cruise</a>
+                    </div>
+                </div>
+                
+                <!-- Spearfishing Adventures -->
+                <div class="service-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Professional Spearfishing Adventure in Belize Waters">
+                        <div class="service-badge adventure">Adventure</div>
+                        <div class="service-overlay">
+                            <div class="overlay-content">
+                                <h4>Underwater Hunting</h4>
+                                <p>Spearfishing • Free Diving • Expert Guidance</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="service-content">
+                        <div class="service-header">
+                            <h3 class="service-title">Spearfishing Adventures</h3>
+                            <div class="service-price">
+                                <span class="price-from">From</span>
+                                <span class="price-amount">$750</span>
+                                <span class="price-period">/ Day</span>
+                            </div>
+                        </div>
+                        <p class="service-description">
+                            Experience the ancient art of spearfishing in Belize's pristine waters. 
+                            Learn sustainable hunting techniques while targeting lobster, grouper, and snapper.
+                        </p>
+                        <div class="service-features">
+                            <div class="feature-item">
+                                <i class="fas fa-swimming-pool"></i>
+                                <span>Free Diving Training</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-crosshairs"></i>
+                                <span>Spear Equipment Included</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-fish"></i>
+                                <span>Sustainable Practices</span>
+                            </div>
+                            <div class="feature-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Expert Instruction</span>
+                            </div>
+                        </div>
+                        <a href="#booking" class="btn btn-primary btn-block">Book Spearfishing</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Premium Charter Services -->
+            <div class="premium-services-section">
+                <div class="section-header text-center" data-aos="fade-up">
+                    <span class="section-label">Premium Experiences</span>
+                    <h2 class="section-title">Exclusive Adventures</h2>
+                    <p class="section-description">
+                        Luxury charters and specialized experiences for the ultimate Belize adventure
+                    </p>
+                </div>
+                <div class="premium-services-grid">
+                    <!-- Fly Fishing Expeditions -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="400">
+                        <div class="service-image">
+                            <img src="https://gofishbelize.com/wp-content/themes/gofishbelize/images/slide03.jpg.webp" alt="Fly Fishing for Permit and Bonefish in Belize Flats">
+                            <div class="service-badge premium">Fly Fishing</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Grand Slam Pursuit</h4>
+                                    <p>Tarpon • Permit • Bonefish • Expert Guide</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Fly Fishing Expeditions</h3>
+                                <div class="service-price">
+                                    <span class="price-from">From</span>
+                                    <span class="price-amount">$800</span>
+                                    <span class="price-period">/ Day</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Target the legendary "Grand Slam" - Tarpon, Permit, and Bonefish in one day. 
+                                Captain Rene's 15+ years of flats experience gives you the best shot at this ultimate achievement.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-clock"></i>
+                                    <span>Full Day Expedition</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-water"></i>
+                                    <span>Shallow Water Flats</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-fish"></i>
+                                    <span>Fly Fishing Equipment</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-trophy"></i>
+                                    <span>Grand Slam Attempt</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Book Fly Fishing</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Multi-Day Adventure Packages -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="500">
+                        <div class="service-image">
+                            <img src="https://ik.imagekit.io/inxxxtow4nf/Belize/tr:w-1536/snorkelling_1000_vCXvXBSZEa.jpg" alt="Multi-Day Island Hopping Adventure Package">
+                            <div class="service-badge exclusive">Multi-Day</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Ultimate Belize Experience</h4>
+                                    <p>3-7 Days • All Activities • Island Camping</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Multi-Day Adventure Packages</h3>
+                                <div class="service-price">
+                                    <span class="price-from">From</span>
+                                    <span class="price-amount">$1,200</span>
+                                    <span class="price-period">/ Person</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                The ultimate Belize experience combining deep-sea fishing, reef diving, island camping, 
+                                and cultural immersion. Perfect for serious adventurers wanting to explore it all.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>3-7 Day Packages</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-island-tropical"></i>
+                                    <span>Island Hopping</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-tent"></i>
+                                    <span>Island Camping Option</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <span>All Meals Included</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Plan Multi-Day</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Whale Shark Encounters -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="600">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2074&q=80" alt="Swimming with Whale Sharks at Gladden Spit Belize">
+                            <div class="service-badge seasonal">Seasonal</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Gentle Giants Experience</h4>
+                                    <p>March-June • Gladden Spit • Life-changing</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Whale Shark Encounters</h3>
+                                <div class="service-price">
+                                    <span class="price-seasonal">Seasonal Pricing</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Swim with the world's largest fish at Gladden Spit Marine Reserve. 
+                                This life-changing experience is available March-June during spawning season.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-calendar"></i>
+                                    <span>March - June Only</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-swimming-pool"></i>
+                                    <span>Swimming Encounter</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-camera"></i>
+                                    <span>Underwater Photography</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-leaf"></i>
+                                    <span>Marine Conservation</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Check Availability</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Corporate & Private Events -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="700">
+                        <div class="service-image">
+                            <img src="https://lirp.cdn-website.com/afeb9004/dms3rep/multi/opt/yolo-sunset-1920w.jpg" alt="Corporate Event Charter with Luxury Amenities">
+                            <div class="service-badge corporate">Corporate</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Executive Experiences</h4>
+                                    <p>Team Building • Client Entertainment • Luxury</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Corporate & Private Events</h3>
+                                <div class="service-price">
+                                    <span class="price-contact">Custom Packages</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Luxury charter experiences for corporate retreats, client entertainment, and special events. 
+                                Professional service with business amenities and flexible itineraries.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Up to 12 Guests</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-wifi"></i>
+                                    <span>Business Amenities</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-concierge-bell"></i>
+                                    <span>Full Service Catering</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-handshake"></i>
+                                    <span>Team Building Activities</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Plan Corporate Event</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Night Fishing Adventures -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="800">
+                        <div class="service-image">
+                            <img src="https://www.montanaangler.com/sites/default/files/uploads/2017-12/turneffe.flats-25.jpg" alt="Night Fishing Adventure Under Caribbean Stars">
+                            <div class="service-badge adventure">Night Fishing</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Under The Stars</h4>
+                                    <p>Nocturnal Species • LED Lights • Adventure</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Night Fishing Adventures</h3>
+                                <div class="service-price">
+                                    <span class="price-from">From</span>
+                                    <span class="price-amount">$750</span>
+                                    <span class="price-period">/ Trip</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Experience Belize waters after dark targeting nocturnal species. LED underwater lights 
+                                attract bait fish, creating spectacular fishing under the Caribbean stars.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-moon"></i>
+                                    <span>6 PM - 12 AM</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-lightbulb"></i>
+                                    <span>LED Light System</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-fish"></i>
+                                    <span>Nocturnal Species</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-star"></i>
+                                    <span>Stargazing Included</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Book Night Fishing</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Photography Expeditions -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="900">
+                        <div class="service-image">
+                            <img src="https://runwildmychild.com/wp-content/uploads/2024/04/GOPR1454-1200x771.jpg" alt="Professional Photography Expedition Charter">
+                            <div class="service-badge photo">Photography</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Capture Paradise</h4>
+                                    <p>Pro Photographer • Perfect Locations • Memories</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Photography Expeditions</h3>
+                                <div class="service-price">
+                                    <span class="price-from">From</span>
+                                    <span class="price-amount">$950</span>
+                                    <span class="price-period">/ Day</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Professional photography charters to Belize's most photogenic locations. Perfect for 
+                                engagement shoots, family portraits, or capturing your fishing achievements.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-camera-retro"></i>
+                                    <span>Professional Photographer</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-map-marked-alt"></i>
+                                    <span>Scenic Locations</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-images"></i>
+                                    <span>200+ Edited Photos</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-cloud-download-alt"></i>
+                                    <span>Digital Gallery</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Book Photo Charter</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Beach Picnic & Island Exploration -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="1000">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2072&q=80" alt="Private Beach Picnic and Island Exploration">
+                            <div class="service-badge romantic">Romance</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Paradise Found</h4>
+                                    <p>Private Beach • Gourmet Picnic • Complete Privacy</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Beach Picnic & Island Exploration</h3>
+                                <div class="service-price">
+                                    <span class="price-from">From</span>
+                                    <span class="price-amount">$850</span>
+                                    <span class="price-period">/ Day</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Escape to a private beach paradise with gourmet picnic service. Explore hidden coves, 
+                                collect shells, and enjoy complete privacy in one of Belize's most beautiful settings.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-umbrella-beach"></i>
+                                    <span>Private Beach Access</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <span>Gourmet Picnic Setup</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-island-tropical"></i>
+                                    <span>Island Exploration</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-heart"></i>
+                                    <span>Romantic Setting</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Book Beach Escape</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Cave Exploration & Blue Hole Adventure -->
+                    <div class="service-card premium" data-aos="fade-up" data-aos-delay="1100">
+                        <div class="service-image">
+                            <img src="https://images.unsplash.com/photo-1582967788606-a171c1080cb0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" alt="Blue Hole Cave Diving and Exploration Adventure">
+                            <div class="service-badge exclusive">Exclusive</div>
+                            <div class="service-overlay">
+                                <div class="overlay-content">
+                                    <h4>Natural Wonders</h4>
+                                    <p>Blue Hole • Cave Systems • UNESCO Site</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="service-content">
+                            <div class="service-header">
+                                <h3 class="service-title">Cave & Blue Hole Exploration</h3>
+                                <div class="service-price">
+                                    <span class="price-from">From</span>
+                                    <span class="price-amount">$1,200</span>
+                                    <span class="price-period">/ Day</span>
+                                </div>
+                            </div>
+                            <p class="service-description">
+                                Explore Belize's famous Blue Hole and underwater cave systems. This world-class diving experience 
+                                takes you to UNESCO World Heritage sites with crystal-clear visibility and stunning formations.
+                            </p>
+                            <div class="service-features">
+                                <div class="feature-item">
+                                    <i class="fas fa-water"></i>
+                                    <span>Blue Hole Diving</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-mountain"></i>
+                                    <span>Cave Exploration</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-award"></i>
+                                    <span>UNESCO World Site</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-diving-helmet"></i>
+                                    <span>Advanced Diving Gear</span>
+                                </div>
+                            </div>
+                            <a href="#booking" class="btn btn-primary btn-block">Explore Blue Hole</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Service Add-ons -->
+            <div class="service-addons" data-aos="fade-up" data-aos-delay="400">
+                <h3 class="addons-title">Enhance Your Experience</h3>
+                <div class="addons-grid">
+                    <div class="addon-item">
+                        <i class="fas fa-camera"></i>
+                        <span>Professional Photography</span>
+                        <span class="addon-price">+$100</span>
+                    </div>
+                    <div class="addon-item">
+                        <i class="fas fa-fish"></i>
+                        <span>Fish Cleaning & Packaging</span>
+                        <span class="addon-price">+$50</span>
+                    </div>
+                    <div class="addon-item">
+                        <i class="fas fa-utensils"></i>
+                        <span>Gourmet Lunch Package</span>
+                        <span class="addon-price">+$75</span>
+                    </div>
+                    <div class="addon-item">
+                        <i class="fas fa-shuttle-van"></i>
+                        <span>Hotel Transportation</span>
+                        <span class="addon-price">+$60</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Gallery -->
+    <section id="gallery" class="gallery section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-label">Experience Gallery</span>
+                <h2 class="section-title">See the Adventures</h2>
+                <p class="section-description">
+                    Real moments from real adventures - trophy catches, family fun, and island paradise
+                </p>
+            </div>
+            
+            <div class="gallery-tabs" data-aos="fade-up" data-aos-delay="100">
+                <button class="tab-btn active" data-tab="all">All Adventures</button>
+                <button class="tab-btn" data-tab="fishing">Fishing Catches</button>
+                <button class="tab-btn" data-tab="snorkeling">Barrier Reef</button>
+                <button class="tab-btn" data-tab="sunset">Sunset Cruises</button>
+                <button class="tab-btn" data-tab="family">Family Fun</button>
+                <button class="tab-btn" data-tab="island">Island Paradise</button>
+            </div>
+            
+            <div class="gallery-grid" data-aos="fade-up" data-aos-delay="200">
+                <!-- Gallery items will be populated by JavaScript -->
+                <div class="gallery-item fishing" data-category="fishing">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/97b6b4e552eae7efd1654b0b0d80c490" alt="Trophy Mahi-Mahi Catch">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Trophy Mahi-Mahi</h4>
+                            <p>Captain Rene with a massive catch</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://page.gensparksite.com/v1/base64_upload/97b6b4e552eae7efd1654b0b0d80c490">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item family" data-category="family">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/214c0a764a5975f99d88415f551b13de" alt="Young angler with catch">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Young Angler Success</h4>
+                            <p>Kids love fishing with Captain Rene</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://page.gensparksite.com/v1/base64_upload/214c0a764a5975f99d88415f551b13de">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item island" data-category="island">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/e19fa68aaa0fa2a7acb0b1aa9579099a" alt="Island paradise beach">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Island Paradise</h4>
+                            <p>Pristine beaches and crystal waters</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://page.gensparksite.com/v1/base64_upload/e19fa68aaa0fa2a7acb0b1aa9579099a">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item family island" data-category="family">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/b80228dcfb97df230a67ebcee93760e8" alt="Beach dining experience">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Fresh Seafood Feast</h4>
+                            <p>Your catch prepared fresh on the beach</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://page.gensparksite.com/v1/base64_upload/b80228dcfb97df230a67ebcee93760e8">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- SUNSET CRUISE PHOTOS -->
+                <div class="gallery-item sunset" data-category="sunset">
+                    <img src="https://www.hamanasi.com/wp-content/uploads/2015/12/Sunset_WEB_DSC5431.jpg" alt="Romantic Belize sunset cruise with champagne">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Romantic Sunset Magic</h4>
+                            <p>Champagne toasts as the sun sets over Belize</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://www.hamanasi.com/wp-content/uploads/2015/12/Sunset_WEB_DSC5431.jpg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item sunset family" data-category="sunset">
+                    <img src="https://lirp.cdn-website.com/afeb9004/dms3rep/multi/opt/yolo-sunset-1920w.jpg" alt="Family enjoying dinner cruise at sunset">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Sunset Dinner Cruise</h4>
+                            <p>Gourmet dining as day turns to night</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://lirp.cdn-website.com/afeb9004/dms3rep/multi/opt/yolo-sunset-1920w.jpg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- SNORKELING BARRIER REEF PHOTOS -->
+                <div class="gallery-item snorkeling" data-category="snorkeling">
+                    <img src="https://www.sunbreezesuites.com/wp-content/uploads/2025/04/belize-snorkeling-1170x650.png" alt="Snorkeling the incredible Belize Barrier Reef">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Barrier Reef Snorkeling</h4>
+                            <p>World's 2nd largest reef system</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://www.sunbreezesuites.com/wp-content/uploads/2025/04/belize-snorkeling-1170x650.png">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item snorkeling family" data-category="snorkeling">
+                    <img src="https://runwildmychild.com/wp-content/uploads/2024/04/GOPR1454-1200x771.jpg" alt="Family snorkeling adventure in crystal clear waters">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Family Snorkel Adventure</h4>
+                            <p>Kids and adults love exploring the reef</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://runwildmychild.com/wp-content/uploads/2024/04/GOPR1454-1200x771.jpg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item snorkeling" data-category="snorkeling">
+                    <img src="https://chabilmarvillas.com/wp-content/uploads/2019/04/image1-2.jpg" alt="Swimming with whale sharks at Gladden Spit">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Whale Shark Encounter</h4>
+                            <p>Swimming with gentle giants (seasonal)</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://chabilmarvillas.com/wp-content/uploads/2019/04/image1-2.jpg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- FLY FISHING PHOTOS -->
+                <div class="gallery-item fishing" data-category="fishing">
+                    <img src="https://gofishbelize.com/wp-content/themes/gofishbelize/images/slide03.jpg.webp" alt="Fly fishing for permit on Belize flats">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Fly Fishing Paradise</h4>
+                            <p>Stalking permit on crystal clear flats</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://gofishbelize.com/wp-content/themes/gofishbelize/images/slide03.jpg.webp">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fishing" data-category="fishing">
+                    <img src="https://bluebonefishbelize.com/wp-content/uploads/2023/10/holding-a-permit-scaled-e1696283955587.jpeg" alt="Angler with trophy permit fish">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Trophy Permit</h4>
+                            <p>The Holy Grail of flats fishing</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://bluebonefishbelize.com/wp-content/uploads/2023/10/holding-a-permit-scaled-e1696283955587.jpeg">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gallery-item fishing" data-category="fishing">
+                    <img src="https://page.gensparksite.com/v1/base64_upload/2f6908081428326634f1bae959d5cb99" alt="Professional marina setup">
+                    <div class="gallery-overlay">
+                        <div class="gallery-info">
+                            <h4>Professional Operation</h4>
+                            <p>Clean, safe, and well-equipped</p>
+                        </div>
+                        <button class="gallery-zoom" data-image="https://page.gensparksite.com/v1/base64_upload/2f6908081428326634f1bae959d5cb99">
+                            <i class="fas fa-search-plus"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Video Gallery -->
+            <div class="video-gallery" data-aos="fade-up" data-aos-delay="300">
+                <h3 class="video-title">Live Action Videos</h3>
+                <div class="video-grid">
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline poster="https://page.gensparksite.com/v1/base64_upload/97b6b4e552eae7efd1654b0b0d80c490">
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/6fe8e01e-86e8-4421-8bde-ebe0046a39f1" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Deep Sea Fishing</h4>
+                            <p>Experience the thrill of catching trophy fish in Belize's deep waters</p>
+                        </div>
+                    </div>
+                    
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline poster="https://page.gensparksite.com/v1/base64_upload/e19fa68aaa0fa2a7acb0b1aa9579099a">
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/f6ceb562-18a5-4896-96a4-e7770f1ec627" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Island Hopping Adventure</h4>
+                            <p>Discover hidden gems and pristine beaches across Belize's islands</p>
+                        </div>
+                    </div>
+                    
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline>
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/85a090c4-2143-4a67-9c37-b0032efc36ca" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Barrier Reef Snorkeling</h4>
+                            <p>Explore the world's second-largest barrier reef with vibrant marine life</p>
+                        </div>
+                    </div>
+                    
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline>
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/e1b7fc06-f500-4cc7-a456-fe7e0643fb28" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Caribbean Sunset Experience</h4>
+                            <p>Witness breathtaking sunsets over the Caribbean Sea from our charter</p>
+                        </div>
+                    </div>
+                    
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline>
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/85a090c4-2143-4a67-9c37-b0032efc36ca" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Marine Wildlife Encounter</h4>
+                            <p>Experience close encounters with dolphins, rays, and tropical marine life</p>
+                        </div>
+                    </div>
+                    
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline>
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/85a090c4-2143-4a67-9c37-b0032efc36ca" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Barrier Reef Snorkeling</h4>
+                            <p>Explore vibrant coral reefs and tropical fish in crystal clear waters</p>
+                        </div>
+                    </div>
+                    
+                    <div class="video-item">
+                        <video controls playsinline webkit-playsinline>
+                            <source src="https://page.gensparksite.com/get_upload_url/ce71c61c5ddc8542e773dd9913cb9d31264b36ec109936e5dcdc09f34f46139d/default/e1b7fc06-f500-4cc7-a456-fe7e0643fb28" type="video/mp4">
+                        </video>
+                        <div class="video-info">
+                            <h4>Caribbean Sunset Charter</h4>
+                            <p>Experience breathtaking sunsets on our luxury sunset cruises</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Captain Rene -->
+    <section id="about" class="about section-padding">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text" data-aos="fade-right">
+                    <span class="section-label">Meet Your Captain</span>
+                    <h2 class="section-title">Captain Rene's Story</h2>
+                    <div class="about-description">
+                        <p>
+                            With over 15 years navigating the pristine waters of Belize, Captain Rene 
+                            has built his reputation on delivering unforgettable adventures and trophy catches. 
+                            Born and raised in Belize, he knows every reef, every fishing spot, and every 
+                            secret location where the big fish hide.
+                        </p>
+                        <p>
+                            What started as a passion for fishing has evolved into Belize's premier charter 
+                            service, combining professional expertise with authentic Caribbean hospitality. 
+                            Captain Rene's commitment to safety, sustainability, and creating magical memories 
+                            has earned him loyal customers from around the world.
+                        </p>
+                    </div>
+                    
+                    <div class="captain-credentials">
+                        <div class="credential-item">
+                            <i class="fas fa-certificate"></i>
+                            <span>Licensed Captain</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-first-aid"></i>
+                            <span>First Aid Certified</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-leaf"></i>
+                            <span>Eco-Tourism Advocate</span>
+                        </div>
+                        <div class="credential-item">
+                            <i class="fas fa-language"></i>
+                            <span>English & Spanish</span>
+                        </div>
+                    </div>
+                    
+                    <div class="about-cta">
+                        <a href="#contact" class="btn btn-primary">
+                            <i class="fas fa-comments"></i>
+                            Meet Captain Rene
+                        </a>
+                        <a href="tel:+501XXXXXXX" class="btn btn-outline">
+                            <i class="fas fa-phone"></i>
+                            Call Direct
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="about-image" data-aos="fade-left">
+                    <div class="captain-image-container">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/97b6b4e552eae7efd1654b0b0d80c490" alt="Captain Rene with trophy catch" class="captain-image">
+                        <div class="experience-badge">
+                            <div class="badge-number">15+</div>
+                            <div class="badge-text">Years<br>Experience</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="booking section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-label">Ready for Adventure?</span>
+                <h2 class="section-title">Book Your Charter Today</h2>
+                <p class="section-description">
+                    Choose your preferred adventure and let Captain Rene create memories that will last a lifetime
+                </p>
+            </div>
+            
+            <div class="booking-container">
+                <div class="booking-form-container" data-aos="fade-right">
+                    <!-- GoHighLevel Form Integration Point -->
+                    <form id="charter-booking-form" class="booking-form" data-ghl-form="charter-booking">
+                        <div class="form-header">
+                            <h3>Quick Booking Request</h3>
+                            <p>We'll respond within 15 minutes during business hours</p>
+                        </div>
+                        
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label for="full-name">Full Name *</label>
+                                <input type="text" id="full-name" name="full_name" required 
+                                       placeholder="Enter your full name">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" required 
+                                       placeholder="your@email.com">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="phone">Phone Number *</label>
+                                <input type="tel" id="phone" name="phone" required 
+                                       placeholder="+1 (555) 123-4567">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="whatsapp">WhatsApp Number</label>
+                                <input type="tel" id="whatsapp" name="whatsapp" 
+                                       placeholder="WhatsApp for instant updates">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="charter-type">Charter Type *</label>
+                                <select id="charter-type" name="charter_type" required>
+                                    <option value="">Select your adventure</option>
+                                    <optgroup label="🎣 Fishing Charters">
+                                        <option value="deep-sea-fishing">Deep Sea Fishing (Half Day $650 | Full Day $900)</option>
+                                        <option value="fly-fishing">Fly Fishing Expeditions ($800+)</option>
+                                        <option value="night-fishing">Night Fishing Adventure ($750)</option>
+                                    </optgroup>
+                                    <optgroup label="🌊 Marine Adventures">
+                                        <option value="snorkeling-tour">Barrier Reef Snorkeling ($400-600)</option>
+                                        <option value="whale-sharks">Whale Shark Encounters (Seasonal)</option>
+                                        <option value="sunset-cruise">Luxury Sunset Cruise (Custom)</option>
+                                    </optgroup>
+                                    <optgroup label="🏝️ Premium Experiences">
+                                        <option value="multi-day">Multi-Day Adventure Package ($1,200+)</option>
+                                        <option value="corporate">Corporate & Private Events (Custom)</option>
+                                        <option value="photography">Photography Expedition ($950)</option>
+                                        <option value="custom-charter">Custom Charter Package</option>
+                                    </optgroup>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="group-size">Group Size *</label>
+                                <select id="group-size" name="group_size" required>
+                                    <option value="">How many people?</option>
+                                    <option value="1-2">1-2 People</option>
+                                    <option value="3-4">3-4 People</option>
+                                    <option value="5-6">5-6 People</option>
+                                    <option value="6+">More than 6 (Call for availability)</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="preferred-date">Preferred Date *</label>
+                                <input type="date" id="preferred-date" name="preferred_date" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="backup-date">Backup Date</label>
+                                <input type="date" id="backup-date" name="backup_date">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="experience-level">Fishing Experience</label>
+                                <select id="experience-level" name="experience_level">
+                                    <option value="">Select experience level</option>
+                                    <option value="beginner">Beginner (First time)</option>
+                                    <option value="intermediate">Intermediate (Some experience)</option>
+                                    <option value="advanced">Advanced (Experienced angler)</option>
+                                    <option value="professional">Professional/Tournament level</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="special-occasions">Special Occasion</label>
+                                <select id="special-occasions" name="special_occasion">
+                                    <option value="">No special occasion</option>
+                                    <option value="birthday">Birthday Celebration</option>
+                                    <option value="anniversary">Anniversary</option>
+                                    <option value="honeymoon">Honeymoon</option>
+                                    <option value="corporate">Corporate Event</option>
+                                    <option value="bachelor-bachelorette">Bachelor/Bachelorette Party</option>
+                                    <option value="family-reunion">Family Reunion</option>
+                                    <option value="other">Other (Please specify in notes)</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="dietary-restrictions">Dietary Restrictions or Allergies</label>
+                            <input type="text" id="dietary-restrictions" name="dietary_restrictions" 
+                                   placeholder="Please list any dietary restrictions or food allergies">
+                        </div>
+                        
+                        <div class="form-group full-width">
+                            <label for="additional-requests">Additional Requests or Questions</label>
+                            <textarea id="additional-requests" name="additional_requests" rows="4" 
+                                      placeholder="Let us know about any special requests, questions about equipment, transportation needs, or anything else we should know to make your experience perfect!"></textarea>
+                        </div>
+                        
+                        <!-- Add-ons -->
+                        <div class="form-addons">
+                            <h4>Optional Add-ons</h4>
+                            <div class="addon-checkboxes">
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="addons[]" value="photography">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="addon-text">Professional Photography (+$100)</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="addons[]" value="fish-cleaning">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="addon-text">Fish Cleaning & Packaging (+$50)</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="addons[]" value="lunch">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="addon-text">Gourmet Lunch Package (+$75)</span>
+                                </label>
+                                <label class="checkbox-item">
+                                    <input type="checkbox" name="addons[]" value="transportation">
+                                    <span class="checkbox-custom"></span>
+                                    <span class="addon-text">Hotel Transportation (+$60)</span>
+                                </label>
+                            </div>
+                        </div>
+                        
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-primary btn-large btn-block" id="submit-booking">
+                                <i class="fas fa-paper-plane"></i>
+                                <span>Send Booking Request</span>
+                                <div class="btn-loader"></div>
+                            </button>
+                            <div class="form-note">
+                                <i class="fas fa-shield-alt"></i>
+                                <span>Your information is secure and will only be used for your charter booking</span>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="booking-info" data-aos="fade-left">
+                    <div class="booking-highlights">
+                        <h3>What Happens Next?</h3>
+                        <div class="highlight-steps">
+                            <div class="step-item">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h4>Instant Confirmation</h4>
+                                    <p>You'll receive an immediate email confirmation with trip details</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h4>Personal Call</h4>
+                                    <p>Captain Rene or his team will call within 15 minutes during business hours</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h4>Trip Customization</h4>
+                                    <p>We'll customize your charter based on weather, preferences, and group needs</p>
+                                </div>
+                            </div>
+                            <div class="step-item">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h4>Adventure Begins</h4>
+                                    <p>Meet at the marina for your unforgettable Belizean adventure!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-policies">
+                        <h3>Important Information</h3>
+                        <div class="policy-item">
+                            <i class="fas fa-percent"></i>
+                            <strong>Pricing:</strong> All rates subject to 12.5% tax and 6% service fee
+                        </div>
+                        <div class="policy-item">
+                            <i class="fas fa-cloud-rain"></i>
+                            <strong>Weather Policy:</strong> Full refund for weather-related cancellations
+                        </div>
+                        <div class="policy-item">
+                            <i class="fas fa-calendar-times"></i>
+                            <strong>Cancellation:</strong> 48-hour notice required for full refund
+                        </div>
+                        <div class="policy-item">
+                            <i class="fas fa-hand-holding-usd"></i>
+                            <strong>Deposit:</strong> 50% deposit required to secure your date
+                        </div>
+                        <div class="policy-item">
+                            <i class="fas fa-heart"></i>
+                            <strong>Gratuity:</strong> Tips appreciated for exceptional service (15-20% suggested)
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section-padding">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <span class="section-label">Get In Touch</span>
+                    <h2 class="section-title">Contact Captain Rene</h2>
+                    <p class="contact-description">
+                        Ready to book your adventure or have questions? We're here to help plan 
+                        your perfect Belizean charter experience.
+                    </p>
+                    
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Call Direct</h4>
+                                <a href="tel:+501XXXXXXX" class="method-link">+501-XXX-XXXX</a>
+                                <p>Available 7 AM - 8 PM daily</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon whatsapp">
+                                <i class="fab fa-whatsapp"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>WhatsApp</h4>
+                                <a href="https://wa.me/501XXXXXXX" class="method-link">+501-XXX-XXXX</a>
+                                <p>Instant messaging & photos</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Email</h4>
+                                <a href="mailto:info@renesadventures.com" class="method-link">info@renesadventures.com</a>
+                                <p>Detailed inquiries welcome</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-content">
+                                <h4>Meeting Location</h4>
+                                <address class="method-link">
+                                    [Marina Name]<br>
+                                    [Address], Belize
+                                </address>
+                                <p>Free parking available</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="emergency-contact">
+                        <div class="emergency-icon">
+                            <i class="fas fa-exclamation-triangle"></i>
+                        </div>
+                        <div class="emergency-content">
+                            <h4>24/7 Emergency Line</h4>
+                            <a href="tel:+501XXXXXXX">+501-XXX-XXXX</a>
+                            <p>For guests currently on trips only</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map" data-aos="fade-left">
+                    <div class="map-container">
+                        <!-- Placeholder for interactive map -->
+                        <div class="map-placeholder">
+                            <div class="map-content">
+                                <i class="fas fa-map-marked-alt"></i>
+                                <h3>Marina Location</h3>
+                                <p>Interactive map will be integrated here showing exact meeting location, parking, and nearby amenities</p>
+                                <button class="btn btn-outline">
+                                    <i class="fas fa-directions"></i>
+                                    Get Directions
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Operating Hours -->
+                        <div class="operating-hours">
+                            <h4>Operating Hours</h4>
+                            <div class="hours-grid">
+                                <div class="hours-item">
+                                    <span class="day">Monday - Friday</span>
+                                    <span class="time">6:00 AM - 7:00 PM</span>
+                                </div>
+                                <div class="hours-item">
+                                    <span class="day">Saturday</span>
+                                    <span class="time">5:00 AM - 8:00 PM</span>
+                                </div>
+                                <div class="hours-item">
+                                    <span class="day">Sunday</span>
+                                    <span class="time">6:00 AM - 6:00 PM</span>
+                                </div>
+                            </div>
+                            <p class="hours-note">
+                                <i class="fas fa-info-circle"></i>
+                                Trip times may vary based on tides and weather conditions
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-brand">
+                        <img src="https://page.gensparksite.com/v1/base64_upload/f2c37eb8df5431d674213f6f8ad74779" alt="Rene's Adventures" class="footer-logo">
+                        <h3>Rene's Adventures</h3>
+                        <p>Belize's Premier Charter Company</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook" title="Facebook">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#" class="social-link instagram" title="Instagram">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#" class="social-link youtube" title="YouTube">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                            <a href="https://wa.me/501XXXXXXX" class="social-link whatsapp" title="WhatsApp">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="footer-links">
+                        <div class="footer-section">
+                            <h4>Charter Services</h4>
+                            <ul>
+                                <li><a href="#services">Deep Sea Fishing</a></li>
+                                <li><a href="#services">Snorkeling Tours</a></li>
+                                <li><a href="#services">Island Adventures</a></li>
+                                <li><a href="#services">Sunset Cruises</a></li>
+                                <li><a href="#services">Custom Charters</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h4>Information</h4>
+                            <ul>
+                                <li><a href="#about">About Captain Rene</a></li>
+                                <li><a href="#gallery">Photo Gallery</a></li>
+                                <li><a href="#contact">Contact & Location</a></li>
+                                <li><a href="#booking">Booking Information</a></li>
+                                <li><a href="#safety">Safety Policies</a></li>
+                            </ul>
+                        </div>
+                        
+                        <div class="footer-section">
+                            <h4>Quick Contact</h4>
+                            <ul class="contact-list">
+                                <li>
+                                    <i class="fas fa-phone"></i>
+                                    <a href="tel:+501XXXXXXX">+501-XXX-XXXX</a>
+                                </li>
+                                <li>
+                                    <i class="fas fa-envelope"></i>
+                                    <a href="mailto:info@renesadventures.com">info@renesadventures.com</a>
+                                </li>
+                                <li>
+                                    <i class="fas fa-map-marker-alt"></i>
+                                    <span>[Marina Location], Belize</span>
+                                </li>
+                                <li>
+                                    <i class="fab fa-whatsapp"></i>
+                                    <a href="https://wa.me/501XXXXXXX">WhatsApp Booking</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-bottom">
+                    <div class="footer-legal">
+                        <p>&copy; 2024 Rene's Adventures. All rights reserved.</p>
+                        <div class="legal-links">
+                            <a href="#privacy">Privacy Policy</a>
+                            <a href="#terms">Terms of Service</a>
+                            <a href="#cancellation">Cancellation Policy</a>
+                        </div>
+                    </div>
+                    <div class="footer-certifications">
+                        <span>Licensed & Insured Charter Operator</span>
+                        <span>Belize Tourism Board Certified</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for Image Zoom -->
+    <div id="image-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <img id="modal-image" src="" alt="Enlarged view">
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+    <script src="js/ghl-integration.js"></script>
+    <script src="js/premium-features.js"></script>
+    
+    <!-- GoHighLevel Tracking (to be replaced with actual GHL code) -->
+    <script>
+        // GoHighLevel integration placeholder
+        window.ghlConfig = {
+            formId: 'charter-booking-form',
+            webhookUrl: '/webhook/ghl-booking',
+            customFields: {
+                charter_type: 'Charter Type',
+                group_size: 'Group Size',
+                experience_level: 'Fishing Experience',
+                special_occasion: 'Special Occasion'
+            }
+        };
+    </script>
+</body>
+</html>
